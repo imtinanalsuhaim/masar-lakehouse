@@ -1,9 +1,7 @@
 from datetime import timedelta
-
 from delta.tables import DeltaTable
 from pyspark.sql import Window
 from pyspark.sql import functions as F
-
 from masar.config import GOLD, SILVER
 from masar.spark import get_spark
 
